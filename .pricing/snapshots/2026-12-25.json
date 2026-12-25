@@ -1,0 +1,12 @@
+{
+  "fetchedAt": "2026-12-25T23:25:40.979Z",
+  "pricingPage": {
+    "status": 200,
+    "sha1": "1e31c49e3e76db71afd8170e170e4d9932348533"
+  },
+  "updatesPage": {
+    "status": 200,
+    "sha1": "82058f96bf76a032bc1a85992d32699958c4b5a1"
+  },
+  "extracted": null
+}
