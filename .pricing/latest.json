@@ -1,12 +1,12 @@
 {
-  "fetchedAt": "2027-01-01T00:32:23.559Z",
+  "fetchedAt": "2027-01-02T00:41:35.351Z",
   "pricingPage": {
     "status": 200,
-    "sha1": "aec5779fc6ce8c9c9732fc6269235794782a0019"
+    "sha1": "f3f165737f86ca6a435438aca2ddd301bb67daad"
   },
   "updatesPage": {
     "status": 200,
-    "sha1": "f563c62c0b6e99619c305daef55614ad80043ad2"
+    "sha1": "e608a710b1b15eabe0ce838c53d48d09e42b1cfb"
   },
   "extracted": null
 }
